@@ -1,0 +1,57 @@
+﻿N°;Chemin relatif;Nom FR;Nom AR;Largeur;Hauteur;Statut
+1;assets/images/interface/login.webp;Connexion;صورة شاشة الدخول;900;1200;Demandée
+2;assets/images/interface/dashboard-banner.webp;Bannière tableau de bord;لافتة لوحة القيادة;1600;500;Demandée
+3;assets/images/hommes/grand-boubou.webp;Grand boubou homme;بوبو رجالي كبير;1024;1024;Demandée
+4;assets/images/hommes/ensemble-bazin.webp;Ensemble bazin homme;طقم بازان رجالي;1024;1024;Demandée
+5;assets/images/hommes/chemise-wax.webp;Chemise wax homme;قميص واكس رجالي;1024;1024;Demandée
+6;assets/images/hommes/kaftan.webp;Kaftan homme;قفطان رجالي;1024;1024;Demandée
+7;assets/images/hommes/djellaba.webp;Djellaba;جلابة;1024;1024;Demandée
+8;assets/images/hommes/ceremonie.webp;Tenue de cérémonie homme;لباس مناسبات رجالي;1024;1024;Demandée
+9;assets/images/hommes/costume.webp;Costume homme;بدلة رجالية;1024;1024;Demandée
+10;assets/images/hommes/jeans.webp;Jeans;جينز;1024;1024;Demandée
+11;assets/images/hommes/tshirt.webp;T-shirt;تيشيرت;1024;1024;Demandée
+12;assets/images/femmes/robe-bazin.webp;Robe bazin brodée;فستان بازان مطرّز;1024;1024;Demandée
+13;assets/images/femmes/robe-pagne.webp;Robe pagne / wax;فستان من القماش الإفريقي;1024;1024;Demandée
+14;assets/images/femmes/boubou.webp;Boubou femme;بوبو نسائي;1024;1024;Demandée
+15;assets/images/femmes/ensemble-pagne.webp;Ensemble pagne femme;طقم نسائي من القماش الإفريقي;1024;1024;Demandée
+16;assets/images/femmes/abaya.webp;Abaya;عباءة;1024;1024;Demandée
+17;assets/images/femmes/mariage.webp;Tenue de mariage;لباس عرس;1024;1024;Demandée
+18;assets/images/femmes/jupe.webp;Jupe;تنورة;1024;1024;Demandée
+19;assets/images/femmes/pantalon.webp;Pantalon femme;بنطلون نسائي;1024;1024;Demandée
+20;assets/images/femmes/blouse.webp;Blouse;بلوزة;1024;1024;Demandée
+21;assets/images/enfants/garcon-bazin.webp;Ensemble bazin garçon;طقم بازان لولد;1024;1024;Demandée
+22;assets/images/enfants/fille-wax.webp;Robe wax fille;فستان واكس لبنت;1024;1024;Demandée
+23;assets/images/enfants/bebe.webp;Vêtements bébé;ملابس رضيع;1024;1024;Demandée
+24;assets/images/tissus/bazin-riche.webp;Bazin riche;بازان ريش;1024;1024;Demandée
+25;assets/images/tissus/bazin-getzner.webp;Bazin Getzner;بازان جيتزنر;1024;1024;Demandée
+26;assets/images/tissus/wax.webp;Wax;واكس;1024;1024;Demandée
+27;assets/images/tissus/super-wax.webp;Super wax;سوبر واكس;1024;1024;Demandée
+28;assets/images/tissus/pagne-baoule.webp;Pagne baoulé;قماش باولي;1024;1024;Demandée
+29;assets/images/tissus/pagne-senoufo.webp;Toile sénoufo;قماش سينوفو;1024;1024;Demandée
+30;assets/images/tissus/guipure.webp;Guipure;قماش الدانتيل (غيبور);1024;1024;Demandée
+31;assets/images/tissus/soie.webp;Soie;حرير;1024;1024;Demandée
+32;assets/images/tissus/satin.webp;Satin;ساتان;1024;1024;Demandée
+33;assets/images/tissus/coton.webp;Coton;قطن;1024;1024;Demandée
+34;assets/images/tissus/lin.webp;Lin;كتان;1024;1024;Demandée
+35;assets/images/tissus/indigo.webp;Indigo;قماش النيلة;1024;1024;Demandée
+36;assets/images/tissus/brocart.webp;Brocart;بروكار;1024;1024;Demandée
+37;assets/images/tissus/voile.webp;Voile;قماش الفوال;1024;1024;Demandée
+38;assets/images/tissus/mousseline.webp;Mousseline;موسلين;1024;1024;Demandée
+39;assets/images/accessoires/sacs.webp;Sacs;حقائب;1024;1024;Demandée
+40;assets/images/accessoires/chaussures.webp;Chaussures;أحذية;1024;1024;Demandée
+41;assets/images/accessoires/foulards.webp;Foulards;أوشحة;1024;1024;Demandée
+42;assets/images/accessoires/turbans.webp;Turbans / gélés;عمائم ولفّات رأس;1024;1024;Demandée
+43;assets/images/accessoires/bijoux.webp;Bijoux;حُلي;1024;1024;Demandée
+44;assets/images/accessoires/bonnets.webp;Bonnets / chéchias;قبعات وشاشية;1024;1024;Demandée
+45;assets/images/accessoires/parfums.webp;Parfums;عطور;1024;1024;Demandée
+46;assets/images/accessoires/montres.webp;Montres;ساعات;1024;1024;Demandée
+47;assets/images/accessoires/ceintures.webp;Ceintures;أحزمة;1024;1024;Demandée
+48;assets/images/accessoires/lunettes.webp;Lunettes;نظارات;1024;1024;Demandée
+49;assets/images/accessoires/portefeuilles.webp;Portefeuilles;محافظ;1024;1024;Demandée
+50;assets/images/couture/machine-coudre.webp;Machine à coudre;آلة خياطة;1024;1024;Demandée
+51;assets/images/couture/broderie.webp;Broderie;تطريز;1024;1024;Demandée
+52;assets/images/accessoires/chapelet-tasbih.webp;Chapelet (tasbih);سبحة;1024;1024;Bonus
+53;assets/images/accessoires/tapis-priere.webp;Tapis de prière;سجادة صلاة;1024;1024;Bonus
+54;assets/images/hommes/jalabiya-blanche.webp;Jalabiya blanche;جلابية بيضاء;1024;1024;Bonus
+55;assets/images/hommes/jalabiya-brodee.webp;Jalabiya brodée;جلابية مطرزة;1024;1024;Bonus
+56;assets/images/accessoires/parfum-oud.webp;Parfum oud;عطر عود;1024;1024;Bonus

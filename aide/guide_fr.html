@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="fr" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FASHION BUSINESS CI — Guide d'utilisation</title><link rel="icon" href="../assets/icons/icon-192.png"><style>
+:root{--acc:#7C2946;--acc2:#9b3a5c;--gold:#D4AF37;--ink:#1f1a1d;--mut:#6b6066;--bg:#fbf7f4;--line:#eadfd8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:15px/1.65 "Segoe UI",Inter,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+[dir=rtl] body,[dir=rtl] body *{font-family:Cairo,Tahoma,"Segoe UI",Arial,sans-serif}
+.cover{background:linear-gradient(135deg,#3a1222,var(--acc) 60%,var(--acc2));color:#fff;padding:56px 7vw 46px;position:relative;overflow:hidden}
+.cover:after{content:"";position:absolute;inset:auto -80px -120px auto;width:340px;height:340px;border:28px solid rgba(212,175,55,.25);border-radius:50%}
+.cover .brand{display:flex;align-items:center;gap:16px}.cover img{width:72px;height:72px;border-radius:16px;background:#fff;padding:6px}
+.cover h1{margin:0;font-size:34px;letter-spacing:.5px}.cover h1 em{font-style:normal;color:var(--gold)}
+.cover h2{margin:26px 0 6px;font-size:28px;font-weight:700}.cover p{margin:4px 0;opacity:.92}
+.cover .ver{display:inline-block;margin-top:16px;padding:5px 14px;border:1px solid rgba(255,255,255,.4);border-radius:99px;font-size:13px}
+.wrap{max-width:1040px;margin:0 auto;padding:28px 5vw 60px}
+.toc{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 24px;margin:0 0 26px}
+.toc h3{margin:0 0 10px;color:var(--acc)}.toc ol{columns:2;margin:0;padding-inline-start:22px}.toc li{margin:3px 0;break-inside:avoid}
+.toc a{color:var(--ink);text-decoration:none}.toc a:hover{color:var(--acc)}
+section{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin:0 0 22px}
+section h2{margin:0 0 8px;color:var(--acc);font-size:22px;display:flex;gap:10px;align-items:center}
+section h2 .n{display:inline-grid;place-items:center;min-width:34px;height:34px;border-radius:10px;background:var(--acc);color:#fff;font-size:16px}
+.intro{color:var(--mut);margin:0 0 10px}
+ol.steps{margin:8px 0 14px;padding-inline-start:24px}ol.steps li{margin:6px 0}ol.steps li::marker{color:var(--acc);font-weight:700}
+figure{margin:14px 0 18px;text-align:center}figure img{max-width:100%;border:1px solid var(--line);border-radius:10px;box-shadow:0 6px 18px rgba(60,20,35,.10)}
+figure.phone img{max-width:320px}figure.doc img{max-width:560px}figure.tk img{max-width:300px}
+figcaption{font-size:13px;color:var(--mut);margin-top:6px}
+.tip{border-inline-start:4px solid var(--gold);background:#fdf8e8;padding:10px 14px;border-radius:8px;margin:6px 0 0}
+.tip b:first-child{color:#8a6d00}
+table.k{border-collapse:collapse;width:100%}table.k td{border-bottom:1px solid var(--line);padding:8px 10px}
+kbd{display:inline-block;min-width:28px;padding:2px 8px;border:1px solid #cdbfc6;border-bottom-width:3px;border-radius:6px;background:#faf6f8;font:600 13px/1.4 Consolas,monospace;direction:ltr}
+details{border-bottom:1px solid var(--line);padding:10px 0}summary{cursor:pointer;font-weight:600}details p{margin:8px 0 0;color:var(--mut)}
+footer{text-align:center;color:var(--mut);font-size:13px;padding:10px 0 30px}
+.top{position:fixed;bottom:18px;inset-inline-end:18px;background:var(--acc);color:#fff;border-radius:99px;padding:8px 14px;text-decoration:none;font-size:13px}
+@media(max-width:700px){.toc ol{columns:1}.cover{padding:36px 6vw}}
+@media print{body{background:#fff;font-size:12.5px}.top{display:none}.wrap{padding:0;max-width:none}
+ .cover{-webkit-print-color-adjust:exact;print-color-adjust:exact;page-break-after:always;min-height:96vh;display:flex;flex-direction:column;justify-content:center;border-radius:0}
+ .toc{page-break-after:always;border:none}section{border:none;padding:0;margin:0 0 8mm}section h2{break-after:avoid;page-break-after:avoid}.intro,ol.steps{break-after:avoid}.tip{break-inside:avoid;break-before:avoid}
+ figure{page-break-inside:avoid}figure{margin:8px 0 10px}figure img{max-height:92mm;box-shadow:none}figure.doc img{max-height:200mm}.tip,section h2 .n,.cover{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ details{page-break-inside:avoid}details>p{display:block}}
+</style></head><body>
+<header class="cover" id="top"><div class="brand"><img src="../assets/icons/icon-192.png" alt=""><h1>FASHION <em>BUSINESS CI</em></h1></div><h2>Guide d'utilisation</h2><p>Logiciel de gestion pour boutiques de mode, tissus et ateliers de couture</p><p>Éditeur : Kone Mamoud — كوني مامود · Support et licences (WhatsApp) : 0747423404</p><span class="ver">Version 2.3 — décembre 2026</span></header><main class="wrap">
+<nav class="toc"><h3>Sommaire</h3><ol><li><a href="#demarrage">Installation et premier démarrage</a></li><li><a href="#tableau">Tableau de bord</a></li><li><a href="#articles">Articles et variantes (taille, couleur, motif)</a></li><li><a href="#tissus">Tissus, rouleaux et unités (mètre, yard, complet)</a></li><li><a href="#caisse">Caisse (point de vente)</a></li><li><a href="#commandes">Commandes et réservations (mise de côté)</a></li><li><a href="#couture">Atelier couture et mesures</a></li><li><a href="#stock">Stock, inventaire et transferts</a></li><li><a href="#achats">Achats et fournisseurs</a></li><li><a href="#clients">Clients, crédits et fidélité</a></li><li><a href="#promos">Promotions et catalogue WhatsApp</a></li><li><a href="#paie">Personnel et salaires</a></li><li><a href="#compta">Comptabilité</a></li><li><a href="#rapports">Rapports</a></li><li><a href="#documents">Factures et documents</a></li><li><a href="#sauvegarde">Sauvegarde et restauration</a></li><li><a href="#utilisateurs">Utilisateurs, rôles et licence</a></li><li><a href="#raccourcis">Raccourcis clavier</a></li><li><a href="#faq">Questions fréquentes</a></li></ol></nav>
+<section id="demarrage"><h2><span class="n">1</span>Installation et premier démarrage</h2><p class="intro">FASHION BUSINESS CI fonctionne entièrement hors ligne, dans le navigateur (Edge ou Chrome). Les données restent sur l'ordinateur.</p>
+<ol class="steps"><li>Décompressez le ZIP puis double-cliquez sur <b>INSTALLER_WINDOWS.bat</b> : le programme est copié dans votre profil Windows et une icône est créée sur le Bureau.</li><li>Sans installation, vous pouvez aussi ouvrir directement <b>index.html</b> (ou <b>index_autonome.html</b>, un seul fichier à copier sur clé USB).</li><li>Au premier lancement, saisissez le nom de la boutique, votre nom, un identifiant et un mot de passe : ce compte devient l'administrateur général.</li><li>Choisissez la langue (Français, العربية, English) en haut de l'écran ; elle peut être changée à tout moment.</li></ol>
+<figure class=""><img src="img/fr/01_installation.jpg" alt="Écran de premier démarrage" loading="lazy"><figcaption>Figure 1 — Écran de premier démarrage</figcaption></figure>
+<figure class=""><img src="img/fr/02_tableau_vide.jpg" alt="Tableau de bord d'une boutique neuve" loading="lazy"><figcaption>Figure 2 — Tableau de bord d'une boutique neuve</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Pour découvrir le logiciel, chargez les <b>données de démonstration</b> (Paramètres → Démonstration). Elles se suppriment en un clic quand vous commencez pour de vrai.</p>
+</section>
+<section id="tableau"><h2><span class="n">2</span>Tableau de bord</h2><p class="intro">Le tableau de bord résume la journée : chiffre d'affaires, encaissements, crédits clients, alertes de stock, commandes de couture à livrer et réservations en cours.</p>
+<ol class="steps"><li>Les cartes en haut donnent les totaux du jour et du mois.</li><li>La partie « mode » montre les meilleures tailles et couleurs, les tissus qui baissent et les retouches en retard.</li><li>La cloche en haut liste les alertes (stock bas, échéances, commandes en retard) : cliquez sur une alerte pour ouvrir la page concernée.</li></ol>
+<figure class=""><img src="img/fr/03_tableau_de_bord.jpg" alt="Tableau de bord avec données" loading="lazy"><figcaption>Figure 3 — Tableau de bord avec données</figcaption></figure>
+<figure class=""><img src="img/fr/04_tableau_mode.jpg" alt="Indicateurs propres à la mode" loading="lazy"><figcaption>Figure 4 — Indicateurs propres à la mode</figcaption></figure>
+<p class="tip"><b>Astuce :</b> La recherche globale (Ctrl+K) trouve un article, un client ou une facture depuis n'importe quelle page.</p>
+</section>
+<section id="articles"><h2><span class="n">3</span>Articles et variantes (taille, couleur, motif)</h2><p class="intro">Chaque modèle (par exemple « Robe bazin brodée ») peut avoir plusieurs variantes. Chaque variante a son propre stock, son code-barres et son prix.</p>
+<ol class="steps"><li>Menu <b>Articles</b> → <b>Nouvel article</b> : saisissez d'abord le code, puis le nom, la catégorie, le prix d'achat et de vente.</li><li>Ouvrez l'article (le modèle) puis <b>Créer des variantes</b> : choisissez tailles et couleurs, toutes les combinaisons sont créées en une fois. L'onglet <b>Variantes</b> montre le stock par taille et couleur.</li><li>À la caisse, cliquer sur un modèle ouvre le choix de la variante (taille / couleur) avec le stock de chacune.</li></ol>
+<figure class=""><img src="img/fr/07_articles.jpg" alt="Liste des articles" loading="lazy"><figcaption>Figure 5 — Liste des articles</figcaption></figure>
+<figure class=""><img src="img/fr/08_variantes.jpg" alt="Grille des variantes" loading="lazy"><figcaption>Figure 6 — Grille des variantes</figcaption></figure>
+<figure class=""><img src="img/fr/05_choix_variante.jpg" alt="Choix de la variante à la caisse" loading="lazy"><figcaption>Figure 7 — Choix de la variante à la caisse</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Imprimez les étiquettes code-barres depuis la liste des articles pour vendre plus vite avec la douchette.</p>
+</section>
+<section id="tissus"><h2><span class="n">4</span>Tissus, rouleaux et unités (mètre, yard, complet)</h2><p class="intro">Les tissus sont vendus au mètre, au yard, au complet (6 yards) ou au demi-complet. Le stock est toujours compté dans l'unité de base de l'article ; le logiciel convertit (1 yard = 0,9144 m).</p>
+<ol class="steps"><li>Dans la fiche de l'article, cochez <b>Tissu suivi par rouleaux</b> et indiquez la largeur.</li><li>Ajoutez les unités de vente : yard, complet, demi-complet, avec un prix propre ou calculé.</li><li>Onglet <b>Rouleaux de tissu</b> : chaque rouleau garde sa longueur restante ; une vente prend d'abord le rouleau choisi ou le plus ancien.</li><li>Le total des rouleaux est toujours égal au stock de l'article (contrôlé à chaque opération).</li></ol>
+<figure class=""><img src="img/fr/10_fiche_tissu.jpg" alt="Fiche tissu : unités de vente" loading="lazy"><figcaption>Figure 8 — Fiche tissu : unités de vente</figcaption></figure>
+<figure class=""><img src="img/fr/09_rouleaux.jpg" alt="Suivi des rouleaux" loading="lazy"><figcaption>Figure 9 — Suivi des rouleaux</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Un ajustement de stock d'un tissu (Stock → Ajustement) met aussi à jour le rouleau concerné : stock et rouleaux restent égaux.</p>
+</section>
+<section id="caisse"><h2><span class="n">5</span>Caisse (point de vente)</h2><p class="intro">La caisse enregistre les ventes au comptant, à crédit ou avec paiement mixte (espèces, Wave, Orange Money, MTN, Moov, carte, chèque, virement).</p>
+<ol class="steps"><li>Cherchez l'article (F3) ou scannez son code-barres ; il s'ajoute au panier.</li><li>Choisissez le client (ou « Client comptant »), la quantité, l'unité et la remise si votre rôle l'autorise.</li><li>Choisissez le ou les modes de paiement puis <b>Encaisser</b> (F4). Le ticket ou la facture s'imprime aussitôt.</li><li><b>Mettre en attente</b> (F6) garde la vente de côté pendant que vous servez un autre client ; <b>Ventes en attente</b> (F7) la reprend.</li></ol>
+<figure class=""><img src="img/fr/06_caisse.jpg" alt="Écran de caisse" loading="lazy"><figcaption>Figure 10 — Écran de caisse</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Une vente à crédit exige un client identifié ; le plafond de crédit du client est vérifié automatiquement.</p>
+</section>
+<section id="commandes"><h2><span class="n">6</span>Commandes et réservations (mise de côté)</h2><p class="intro">Une réservation met des articles de côté contre un acompte. Le stock est réservé et le client paie le reste en une ou plusieurs fois.</p>
+<ol class="steps"><li>Menu <b>Commandes & réservations</b> → <b>Nouvelle</b> : client, articles, acompte, date limite.</li><li>Chaque versement est enregistré dans la caisse ; le solde restant est toujours affiché.</li><li>À la livraison, la réservation devient une vente (sans double comptage de l'acompte). Une annulation libère le stock.</li></ol>
+<figure class=""><img src="img/fr/14_reservations.jpg" alt="Liste des réservations" loading="lazy"><figcaption>Figure 11 — Liste des réservations</figcaption></figure>
+<figure class=""><img src="img/fr/15_reservation_detail.jpg" alt="Détail et versements" loading="lazy"><figcaption>Figure 12 — Détail et versements</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Les réservations dont la date limite est dépassée apparaissent dans les alertes.</p>
+</section>
+<section id="couture"><h2><span class="n">7</span>Atelier couture et mesures</h2><p class="intro">L'atelier suit les commandes sur mesure : prise de mesures, tissu fourni par le client ou pris en stock, tailleur, avancement et livraison.</p>
+<ol class="steps"><li>Onglet <b>Mesures</b> : enregistrez les mesures du client (profil homme, femme ou enfant). Elles sont réutilisées pour les commandes suivantes.</li><li><b>Nouvelle confection</b> ou <b>Nouvelle retouche</b> : modèle, tissu (du client, du stock ou sans tissu), prix de la façon, acompte, couturier et échéance.</li><li>Faites avancer l'étape (Reçu, Coupe, Couture, Essayage, Prêt, Livré) ; le client peut être prévenu par WhatsApp et le reste est encaissé à la livraison.</li><li>Le tissu pris en stock est déduit du rouleau choisi ; la rémunération du couturier est réglée avec <b>Payer le couturier</b>.</li></ol>
+<figure class=""><img src="img/fr/16_atelier.jpg" alt="Atelier couture" loading="lazy"><figcaption>Figure 13 — Atelier couture</figcaption></figure>
+<figure class=""><img src="img/fr/17_commande_couture.jpg" alt="Fiche d'une commande" loading="lazy"><figcaption>Figure 14 — Fiche d'une commande</figcaption></figure>
+<figure class=""><img src="img/fr/18_mesures.jpg" alt="Prise de mesures" loading="lazy"><figcaption>Figure 15 — Prise de mesures</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Le bon de commande couture s'imprime avec les mesures pour le tailleur.</p>
+</section>
+<section id="stock"><h2><span class="n">8</span>Stock, inventaire et transferts</h2><p class="intro">La page Stock montre les quantités par dépôt, les mouvements et les alertes de stock minimum.</p>
+<ol class="steps"><li><b>Inventaire</b> : saisissez les quantités comptées ; les écarts sont calculés et validés en une fois.</li><li><b>Transfert</b> : déplacez des articles (ou un rouleau) d'un dépôt à l'autre ; le bon de transfert s'imprime.</li><li>Chaque entrée et sortie est tracée avec l'utilisateur, la date et la référence.</li></ol>
+<figure class=""><img src="img/fr/11_inventaire.jpg" alt="Inventaire" loading="lazy"><figcaption>Figure 16 — Inventaire</figcaption></figure>
+<figure class=""><img src="img/fr/12_transfert.jpg" alt="Transfert entre dépôts" loading="lazy"><figcaption>Figure 17 — Transfert entre dépôts</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Faites l'inventaire des tissus par rouleau : la longueur mesurée remplace la longueur théorique.</p>
+</section>
+<section id="achats"><h2><span class="n">9</span>Achats et fournisseurs</h2><p class="intro">Les achats font entrer le stock et calculent le coût moyen. Ils peuvent être payés au comptant ou à crédit fournisseur.</p>
+<ol class="steps"><li>Menu <b>Achats</b> → <b>Nouvel achat</b> : fournisseur, articles, quantités, prix.</li><li>Pour un modèle à variantes, la <b>grille</b> permet de saisir toutes les tailles / couleurs d'un coup.</li><li>Pour un tissu, chaque ligne peut créer un nouveau rouleau.</li><li>Les dettes fournisseurs apparaissent dans <b>Dettes & créances</b>.</li></ol>
+<figure class=""><img src="img/fr/13_achat_grille.jpg" alt="Saisie d'achat par grille de variantes" loading="lazy"><figcaption>Figure 18 — Saisie d'achat par grille de variantes</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Un achat non soldé reste dû au fournisseur : réglez-le plus tard depuis Dettes & créances.</p>
+</section>
+<section id="clients"><h2><span class="n">10</span>Clients, crédits et fidélité</h2><p class="intro">Le solde de chaque client est calculé à partir des ventes et des paiements : il n'est jamais saisi à la main.</p>
+<ol class="steps"><li>Fiche client : téléphone, plafond de crédit, mesures, historique des achats.</li><li><b>Dettes & créances</b> : encaissez un règlement ; il est imputé aux factures les plus anciennes.</li><li>Le relevé de compte et le rappel de paiement s'envoient par WhatsApp.</li></ol>
+<p class="tip"><b>Astuce :</b> Activez le programme de fidélité dans Paramètres → Fidélité : les points sont calculés à partir des ventes.</p>
+</section>
+<section id="promos"><h2><span class="n">11</span>Promotions et catalogue WhatsApp</h2><p class="intro">Les promotions s'appliquent automatiquement à la caisse. Le catalogue est une page que vous envoyez aux clients par WhatsApp : ils choisissent et vous renvoient la commande.</p>
+<ol class="steps"><li>Onglet <b>Promotions</b> → <b>Nouvelle promotion</b> : pourcentage, montant par article ou prix promotionnel fixe, pour tous les articles, des catégories, des marques ou des modèles choisis, avec une période.</li><li>Onglet <b>Catalogue WhatsApp</b> : titre, langue, numéro WhatsApp, prix affichés ou non, puis <b>Créer le catalogue</b> et <b>Partager</b> (ou envoyez le fichier comme document).</li><li>Le client ouvre le fichier, choisit articles, tailles et couleurs, indique son nom et sa zone, puis envoie la commande sur votre WhatsApp. Le stock n'est pas montré.</li><li>Onglet <b>Commandes reçues</b> : collez le message, <b>Analyser le message</b>, puis <b>Ouvrir dans la caisse</b> ou <b>Créer une réservation</b>.</li></ol>
+<figure class=""><img src="img/fr/19_promotions.jpg" alt="Promotions" loading="lazy"><figcaption>Figure 19 — Promotions</figcaption></figure>
+<figure class=""><img src="img/fr/20_catalogue_options.jpg" alt="Options du catalogue" loading="lazy"><figcaption>Figure 20 — Options du catalogue</figcaption></figure>
+<figure class="phone"><img src="img/fr/21_catalogue_client.jpg" alt="Catalogue vu par le client (téléphone)" loading="lazy"><figcaption>Figure 21 — Catalogue vu par le client (téléphone)</figcaption></figure>
+<figure class=""><img src="img/fr/22_import_commande.jpg" alt="Import d'une commande WhatsApp" loading="lazy"><figcaption>Figure 22 — Import d'une commande WhatsApp</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Sur certains téléphones, l'aperçu HTML de WhatsApp bloque les boutons : demandez au client d'ouvrir le fichier avec son navigateur.</p>
+</section>
+<section id="paie"><h2><span class="n">12</span>Personnel et salaires</h2><p class="intro">La page Personnel &amp; salaires gère les employés, les avances et le bulletin de paie mensuel.</p>
+<ol class="steps"><li><b>Nouvel employé</b> : nom, poste, salaire de base, commission sur ses ventes, retenue CNPS.</li><li><b>Avance sur salaire</b> : versée par la caisse et retenue sur la paie suivante.</li><li><b>Préparer la paie du mois</b> : absences, CNPS (taux paramétrable) et ITS saisi par employé, puis <b>Payer</b> ; le bulletin s'imprime et le paiement passe en caisse et en comptabilité.</li></ol>
+<figure class=""><img src="img/fr/23_paie.jpg" alt="Préparation de la paie" loading="lazy"><figcaption>Figure 23 — Préparation de la paie</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Le logiciel ne calcule aucun barème fiscal : l'ITS est saisi pour chaque employé.</p>
+</section>
+<section id="compta"><h2><span class="n">13</span>Comptabilité</h2><p class="intro">Le journal est produit automatiquement à partir des ventes, achats, encaissements, dépenses et salaires (plan de comptes simplifié inspiré du SYSCOHADA, modifiable).</p>
+<ol class="steps"><li>Onglet <b>Journal</b> : toutes les écritures de la période, toujours équilibrées.</li><li>Onglets <b>Balance</b> et <b>Grand livre</b> : soldes et détail par compte ; le compte 411 correspond aux crédits clients. <b>Plan de comptes</b> est modifiable.</li><li>Bouton CSV pour transmettre les écritures à votre comptable.</li></ol>
+<figure class=""><img src="img/fr/24_comptabilite.jpg" alt="Balance des comptes" loading="lazy"><figcaption>Figure 24 — Balance des comptes</figcaption></figure>
+<p class="tip"><b>Astuce :</b> La comptabilité générée est une aide à la gestion : faites valider vos déclarations fiscales par un professionnel.</p>
+</section>
+<section id="rapports"><h2><span class="n">14</span>Rapports</h2><p class="intro">Les rapports couvrent ventes, marges, stock, caisse, clients et les analyses propres à la mode.</p>
+<ol class="steps"><li>Choisissez la période (jour, semaine, mois ou dates libres).</li><li>Onglet <b>Mode & atelier</b> : ventes par modèle, taille et couleur, tissus, activité de l'atelier.</li><li>Chaque rapport s'imprime ou s'enregistre en PDF.</li></ol>
+<figure class=""><img src="img/fr/25_rapport_mode.jpg" alt="Rapport mode" loading="lazy"><figcaption>Figure 25 — Rapport mode</figcaption></figure>
+</section>
+<section id="documents"><h2><span class="n">15</span>Factures et documents</h2><p class="intro">Factures, tickets, devis, bons de livraison, reçus et états sont produits en A4, A5 ou ticket thermique 58 / 80 mm, en français ou en arabe.</p>
+<ol class="steps"><li>Paramètres → <b>Documents</b> : logo, couleurs, mentions légales (RCCM, NCC), montant en lettres, code-barres et code de contrôle.</li><li>Chaque document porte un numéro unique (FV-000001…) et un code de contrôle pour éviter les falsifications.</li><li>Bouton <b>WhatsApp</b> : envoi du document au client.</li></ol>
+<figure class=""><img src="img/fr/26_parametres_documents.jpg" alt="Paramètres des documents" loading="lazy"><figcaption>Figure 26 — Paramètres des documents</figcaption></figure>
+<figure class="doc"><img src="img/fr/27_facture_a4.jpg" alt="Facture A4" loading="lazy"><figcaption>Figure 27 — Facture A4</figcaption></figure>
+<figure class="tk"><img src="img/fr/28_ticket_80.jpg" alt="Ticket 80 mm" loading="lazy"><figcaption>Figure 28 — Ticket 80 mm</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Testez l'impression thermique sur votre imprimante avant l'ouverture : réglez les marges à « Aucune » dans la fenêtre d'impression.</p>
+</section>
+<section id="sauvegarde"><h2><span class="n">16</span>Sauvegarde et restauration</h2><p class="intro">Les données sont dans le navigateur de l'ordinateur. Une sauvegarde régulière sur clé USB est indispensable.</p>
+<ol class="steps"><li>Paramètres → <b>Sauvegarde</b> → <b>Exporter une sauvegarde</b> : un fichier contenant toutes les données et les photos.</li><li><b>Chiffrer avec un mot de passe</b> protège le fichier (AES-256) (ne l'oubliez pas : il ne peut pas être récupéré).</li><li><b>Restaurer</b> : choisissez le fichier ; une copie de sécurité automatique est faite avant le remplacement.</li><li>Des copies internes sont aussi conservées (bouton <b>Créer une copie maintenant</b>).</li></ol>
+<figure class=""><img src="img/fr/29_sauvegarde.jpg" alt="Sauvegarde" loading="lazy"><figcaption>Figure 29 — Sauvegarde</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Ne videz jamais les données du navigateur (historique, cookies) sans avoir fait une sauvegarde.</p>
+</section>
+<section id="utilisateurs"><h2><span class="n">17</span>Utilisateurs, rôles et licence</h2><p class="intro">Chaque employé a son compte. Les rôles (super administrateur, administrateur, directeur, gestionnaire, comptable, magasinier, caissier) fixent les pages et les actions autorisées.</p>
+<ol class="steps"><li>Menu <b>Utilisateurs</b> : créer un compte, choisir le rôle, ajuster les permissions fines (remise, crédit, annulation, voir le coût…).</li><li>Les actions sensibles au-delà d'un seuil demandent la validation d'un responsable.</li><li>L'écran se verrouille après inactivité ; Ctrl+L le verrouille immédiatement.</li><li>Menu <b>Licence</b> : essai 30 jours, puis envoyez votre identifiant d'installation par WhatsApp au 0747423404. Vous recevez une clé signée (FB2-…) liée à cet appareil : copiez-la et collez-la telle quelle, sans la retaper.</li></ol>
+<figure class=""><img src="img/fr/30_utilisateurs.jpg" alt="Utilisateurs et rôles" loading="lazy"><figcaption>Figure 30 — Utilisateurs et rôles</figcaption></figure>
+<figure class=""><img src="img/fr/31_licence.jpg" alt="Licence" loading="lazy"><figcaption>Figure 31 — Licence</figcaption></figure>
+<p class="tip"><b>Astuce :</b> Gardez l'appareil à la bonne date et heure : si la date recule avant la dernière utilisation, le programme se bloque jusqu'à la correction. Le journal d'activité conserve qui a fait quoi et quand.</p>
+</section>
+<section id="raccourcis"><h2><span class="n">⌨</span>Raccourcis clavier</h2><table class="k"><tr><td style="width:170px"><kbd>Ctrl + K</kbd></td><td>Recherche globale</td></tr><tr><td style="width:170px"><kbd>F2</kbd></td><td>Ouvrir la caisse</td></tr><tr><td style="width:170px"><kbd>F3</kbd></td><td>Rechercher un article (caisse)</td></tr><tr><td style="width:170px"><kbd>F4</kbd></td><td>Encaisser</td></tr><tr><td style="width:170px"><kbd>F6</kbd></td><td>Mettre la vente en attente</td></tr><tr><td style="width:170px"><kbd>F7</kbd></td><td>Ventes en attente</td></tr><tr><td style="width:170px"><kbd>Ctrl + L</kbd></td><td>Verrouiller l'écran</td></tr><tr><td style="width:170px"><kbd>Échap</kbd></td><td>Fermer la fenêtre ouverte</td></tr></table></section>
+<section id="faq"><h2><span class="n">?</span>Questions fréquentes</h2><details open><summary>Faut-il Internet ?</summary><p>Non. Tout fonctionne hors ligne. Internet sert seulement à envoyer des messages WhatsApp.</p></details><details open><summary>Puis-je utiliser le logiciel sur deux ordinateurs ?</summary><p>Chaque ordinateur a ses propres données et sa licence. Pour transférer des données, faites une sauvegarde puis restaurez-la sur l'autre ordinateur.</p></details><details open><summary>J'ai oublié mon mot de passe.</summary><p>Un administrateur peut le réinitialiser dans Utilisateurs. Si c'est le seul administrateur, contactez le support au 0747423404.</p></details><details open><summary>Comment vendre un demi-complet ?</summary><p>Ajoutez l'unité « demi (3 yards) » dans la fiche du tissu ; elle apparaît ensuite dans le choix d'unité à la caisse.</p></details><details open><summary>Le stock d'un tissu ne correspond pas aux rouleaux.</summary><p>Le logiciel les garde toujours égaux. Si la réalité diffère, faites un inventaire du tissu rouleau par rouleau.</p></details><details open><summary>Comment supprimer les données de démonstration ?</summary><p>Paramètres → Démonstration → Supprimer la démonstration. La suppression est refusée si de vraies opérations utilisent ces données.</p></details><details open><summary>L'imprimante thermique coupe le ticket.</summary><p>Choisissez le format 58 ou 80 mm dans Paramètres → Documents et mettez les marges à « Aucune ».</p></details></section>
+<footer>FASHION BUSINESS CI · Éditeur : Kone Mamoud — كوني مامود · Support et licences (WhatsApp) : 0747423404</footer></main><a class="top" href="#top">↑</a></body></html>

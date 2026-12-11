@@ -1,0 +1,79 @@
+FASHION BUSINESS CI — VERSION TÉLÉPHONE / TABLETTE (application web installable, hors ligne)
+Éditeur : Kone Mamoud — كوني مامود · Support / licences : 0747423404 (WhatsApp) · Programme v2.6
+
+=====================================================================
+FRANÇAIS
+=====================================================================
+PRINCIPE
+Ce dossier est mis UNE FOIS sur un hébergement https gratuit. Chaque téléphone ou tablette
+ouvre l'adresse, « installe » l'application sur l'écran d'accueil, puis elle fonctionne
+SANS INTERNET (photos et guide compris). Les données restent DANS chaque appareil :
+l'hébergement ne reçoit aucune vente, aucun client.
+
+A. METTRE EN LIGNE (une seule fois, par l'éditeur) — Netlify, gratuit
+ 1. Sur un ordinateur, décompressez le ZIP.
+ 2. Créez un compte gratuit sur netlify.com (Sign up).
+ 3. Ouvrez app.netlify.com/drop et glissez le DOSSIER FASHION_BUSINESS_CI_WEB dans la page.
+ 4. Netlify donne une adresse du type https://nom-au-hasard.netlify.app
+    (renommable : Site configuration → Change site name, ex. fashion-ci-boutique).
+ 5. Important : si vous déposez sans être connecté, le site doit être « réclamé » (Claim)
+    rapidement, sinon il est supprimé. Connectez-vous AVANT de déposer.
+ Mise à jour plus tard : onglet Deploys du site → glissez le nouveau dossier.
+ Les appareils reçoivent la nouvelle version automatiquement à la prochaine ouverture
+ avec Internet.
+
+B. INSTALLER SUR ANDROID (Chrome)
+ 1. Ouvrez l'adresse https://….netlify.app dans Chrome.
+ 2. Menu ⋮ → « Installer l'application » (ou « Ajouter à l'écran d'accueil »).
+    Le bouton « Installer » du menu utilisateur du programme fait la même chose.
+ 3. Ouvrez une fois l'application avec Internet et attendez ~30 secondes (photos et
+    guide sont copiés dans le téléphone). Ensuite, elle marche sans Internet.
+
+C. INSTALLER SUR iPHONE / iPAD (Safari obligatoire)
+ 1. Ouvrez l'adresse dans SAFARI.
+ 2. Bouton Partager □↑ → « Sur l'écran d'accueil » → Ajouter.
+ 3. Ouvrez toujours le programme par cette icône (pas par Safari), sinon iOS peut
+    effacer les données d'un site non utilisé pendant plusieurs semaines.
+
+D. À SAVOIR
+ • Chaque appareil a ses propres données et sa propre licence (identifiant d'installation
+   dans Licence). Pas de synchronisation entre appareils : pour transférer, faites une
+   sauvegarde puis restaurez-la sur l'autre appareil.
+ • Sauvegarde sur téléphone : Paramètres → Sauvegarde → Exporter ; envoyez le fichier
+   par WhatsApp / e-mail pour le garder ailleurs. Désinstaller l'application EFFACE ses données.
+ • Code-barres : douchette Bluetooth possible ; la lecture par l'appareil photo n'existe pas encore.
+ • Impression : PDF puis partage WhatsApp, ou impression Android ; imprimantes thermiques
+   Bluetooth selon modèle (non testé).
+ • L'adresse est publique : n'importe qui peut ouvrir le programme, mais il exige une
+   licence après 30 jours. Ne mettez JAMAIS le dossier « outils » en ligne.
+
+=====================================================================
+العربية
+=====================================================================
+الفكرة
+يُرفع هذا المجلد مرة واحدة على استضافة https مجانية. كل هاتف أو تابلت يفتح الرابط ويثبّت
+البرنامج على الشاشة الرئيسية، ثم يعمل دون إنترنت (مع الصور والدليل). البيانات تبقى داخل
+كل جهاز، ولا يصل إلى الموقع أي بيع أو عميل.
+
+أ. الرفع على الإنترنت (مرة واحدة) — Netlify مجانًا
+ 1. على الحاسوب فُكّ ضغط ZIP.
+ 2. أنشئ حسابًا مجانيًا على netlify.com.
+ 3. افتح app.netlify.com/drop واسحب مجلد FASHION_BUSINESS_CI_WEB إلى الصفحة.
+ 4. تحصل على رابط مثل https://…netlify.app (يمكن تغيير اسمه من إعدادات الموقع).
+ 5. مهم: سجّل الدخول قبل السحب، لأن الموقع المرفوع دون حساب يُحذف بعد وقت قصير إن لم تطالب به.
+ للتحديث لاحقًا: تبويب Deploys ثم اسحب المجلد الجديد؛ تتحدث الأجهزة تلقائيًا عند فتحها مع الإنترنت.
+
+ب. التثبيت على أندرويد (Chrome)
+ 1. افتح الرابط في Chrome.
+ 2. القائمة ⋮ ← «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».
+ 3. افتح البرنامج مرة مع الإنترنت وانتظر نحو 30 ثانية حتى تُنسخ الصور والدليل، ثم يعمل دون إنترنت.
+
+ج. التثبيت على آيفون / آيباد (Safari فقط)
+ 1. افتح الرابط في Safari.
+ 2. زر المشاركة □↑ ← «إضافة إلى الشاشة الرئيسية».
+ 3. افتح البرنامج دائمًا من هذه الأيقونة، لا من Safari.
+
+د. مهم
+ • لكل جهاز بياناته وترخيصه، ولا مزامنة بين الأجهزة (النقل بالنسخة الاحتياطية).
+ • خذ نسخة احتياطية وأرسلها لنفسك عبر واتساب؛ حذف التطبيق يمسح بياناته.
+ • لا ترفع مجلد outils أبدًا.

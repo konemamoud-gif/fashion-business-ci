@@ -1,0 +1,398 @@
+[
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/grand-boubou.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, grand boubou, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/ensemble-bazin.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, ensemble bazin, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/chemise-wax.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, chemise wax, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/kaftan.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, kaftan, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/djellaba.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, djellaba, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/ceremonie.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, ceremonie, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/costume.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, costume, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/jeans.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, jeans, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/tshirt.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, tshirt, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "femmes",
+    "path": "assets/images/femmes/robe-bazin.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, robe bazin, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "femmes",
+    "path": "assets/images/femmes/robe-pagne.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, robe pagne, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "femmes",
+    "path": "assets/images/femmes/boubou.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, boubou, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "femmes",
+    "path": "assets/images/femmes/ensemble-pagne.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, ensemble pagne, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "femmes",
+    "path": "assets/images/femmes/abaya.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, abaya, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "femmes",
+    "path": "assets/images/femmes/mariage.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, mariage, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "femmes",
+    "path": "assets/images/femmes/jupe.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, jupe, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "femmes",
+    "path": "assets/images/femmes/pantalon.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, pantalon, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "femmes",
+    "path": "assets/images/femmes/blouse.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, blouse, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "enfants",
+    "path": "assets/images/enfants/garcon-bazin.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, garcon bazin, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "enfants",
+    "path": "assets/images/enfants/fille-wax.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, fille wax, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "enfants",
+    "path": "assets/images/enfants/bebe.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, bebe, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/bazin-riche.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, bazin riche, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/bazin-getzner.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, bazin getzner, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/wax.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, wax, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/super-wax.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, super wax, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/pagne-baoule.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, pagne baoule, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/pagne-senoufo.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, pagne senoufo, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/guipure.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, guipure, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/soie.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, soie, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/satin.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, satin, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/coton.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, coton, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/lin.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, lin, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/indigo.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, indigo, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/brocart.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, brocart, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/voile.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, voile, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "tissus",
+    "path": "assets/images/tissus/mousseline.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, mousseline, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/sacs.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, sacs, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/chaussures.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, chaussures, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/foulards.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, foulards, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/turbans.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, turbans, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/bijoux.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, bijoux, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/bonnets.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, bonnets, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/parfums.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, parfums, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/montres.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, montres, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/ceintures.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, ceintures, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/lunettes.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, lunettes, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/portefeuilles.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, portefeuilles, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "couture",
+    "path": "assets/images/couture/prise-mesures.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, prise mesures, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "couture",
+    "path": "assets/images/couture/machine-coudre.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, machine coudre, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "couture",
+    "path": "assets/images/couture/broderie.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, broderie, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "couture",
+    "path": "assets/images/couture/atelier.webp",
+    "prompt": "High resolution realistic West African Ivory Coast fashion retail photograph, atelier, premium natural lighting, no watermark, no text",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/logo.webp",
+    "prompt": "Premium fashion ERP visual logo, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/app-icon.webp",
+    "prompt": "Premium fashion ERP visual app-icon, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/splash.webp",
+    "prompt": "Premium fashion ERP visual splash, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/login.webp",
+    "prompt": "Premium fashion ERP visual login, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/lock-screen.webp",
+    "prompt": "Premium fashion ERP visual lock-screen, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/dashboard-banner.webp",
+    "prompt": "Premium fashion ERP visual dashboard-banner, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/licence.webp",
+    "prompt": "Premium fashion ERP visual licence, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/backup.webp",
+    "prompt": "Premium fashion ERP visual backup, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/empty-stock.webp",
+    "prompt": "Premium fashion ERP visual empty-stock, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "interface",
+    "path": "assets/images/interface/network.webp",
+    "prompt": "Premium fashion ERP visual network, black gold beige palette, professional 3D design, no watermark",
+    "status": "to_create"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/jalabiya-blanche.webp",
+    "prompt": "Image complémentaire (bonus) fournie par l'éditeur",
+    "status": "bonus"
+  },
+  {
+    "category": "hommes",
+    "path": "assets/images/hommes/jalabiya-brodee.webp",
+    "prompt": "Image complémentaire (bonus) fournie par l'éditeur",
+    "status": "bonus"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/chapelet-tasbih.webp",
+    "prompt": "Image complémentaire (bonus) fournie par l'éditeur",
+    "status": "bonus"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/parfum-oud.webp",
+    "prompt": "Image complémentaire (bonus) fournie par l'éditeur",
+    "status": "bonus"
+  },
+  {
+    "category": "accessoires",
+    "path": "assets/images/accessoires/tapis-priere.webp",
+    "prompt": "Image complémentaire (bonus) fournie par l'éditeur",
+    "status": "bonus"
+  }
+]

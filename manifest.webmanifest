@@ -1,0 +1,29 @@
+{
+ "name": "FASHION BUSINESS CI",
+ "short_name": "FASHION CI",
+ "description": "Gestion de boutique de mode, tissus et couture — Côte d'Ivoire",
+ "lang": "fr",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#111827",
+ "theme_color": "#111827",
+ "icons": [
+  {
+   "src": "assets/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "assets/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
