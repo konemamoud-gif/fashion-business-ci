@@ -447,6 +447,8 @@ html{-webkit-tap-highlight-color:transparent;-webkit-text-size-adjust:100%}
  body.mob .card>.bar>*:first-child{grid-column:1/-1}
  body.mob .card>.bar input,body.mob .card>.bar select{width:100%}
  body.mob .side{z-index:45;padding-bottom:env(safe-area-inset-bottom)}
+ /* panneaux déroulants (notifications, compte…) : pleine largeur sous l'en-tête */
+ body.mob .top .panel{position:fixed;left:10px!important;right:10px!important;inset-inline:10px!important;top:calc(66px + env(safe-area-inset-top))!important;width:auto!important;max-width:none!important;max-height:calc(100vh - 170px - env(safe-area-inset-top) - env(safe-area-inset-bottom));overflow:auto;z-index:46}
  /* fenêtres : feuille glissant du bas */
  body.mob .mback{place-items:end stretch;padding:0}
  body.mob .modal{width:100%;max-height:94vh;border-radius:20px 20px 0 0;animation:sheetUp .26s cubic-bezier(.2,.9,.3,1);border-bottom:0}
