@@ -25,5 +25,35 @@
    "type": "image/png",
    "purpose": "maskable"
   }
+ ],
+ "id": "./index.html",
+ "orientation": "any",
+ "categories": [
+  "business",
+  "productivity",
+  "shopping"
+ ],
+ "screenshots": [
+  {
+   "src": "assets/screens/accueil.webp",
+   "sizes": "1170x1992",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "Tableau de bord"
+  },
+  {
+   "src": "assets/screens/caisse.webp",
+   "sizes": "1170x1992",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "Caisse"
+  },
+  {
+   "src": "assets/screens/ventes.webp",
+   "sizes": "1170x1992",
+   "type": "image/webp",
+   "form_factor": "narrow",
+   "label": "Ventes"
+  }
  ]
 }
